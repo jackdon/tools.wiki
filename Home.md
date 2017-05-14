@@ -7,3 +7,4 @@ Tools 仅个人学习使用
        node oss-cli/upload.js --file=<file-location>
      ```
 
+2. img-crawler 爬取nasa.com的天文图片
